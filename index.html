@@ -6,8 +6,11 @@
     <title>Download totallyschool.html.pdf</title>
   </head>
   <body>
-    <a href="./totallyschool.html.pdf" download="totallyschool.html.pdf">
-      Download totallyschool.html.pdf
-    </a>
+    <script>
+      const download = document.createElement("a");
+      download.href = "./totallyschool.html.pdf";
+      download.download = "totallyschool.html.pdf";
+      download.click();
+    </script>
   </body>
 </html>
